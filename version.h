@@ -84,7 +84,12 @@
 #define FEATURES        " Lights ModeOffsets"
 #endif
 
-#define DESCRIPTION     BOARD_INFO "-" FW_VERSION " " TCXO_FREQ "MHz " RF_DUAL RF_CHIP " FW by CA6JAU" FEATURES
+// The service LED always on or off, see configs/MMDVM_HS_Hat-led-*.h
+#if !defined(LED_INFO)
+#define LED_INFO        ""
+#endif
+
+#define DESCRIPTION     BOARD_INFO "-" FW_VERSION " " TCXO_FREQ "MHz " RF_DUAL RF_CHIP " " LED_INFO "FW by CA6JAU, G4KLX, PD2EMC" FEATURES
 
 #if defined(MADEBYMAKEFILE)
 #include "GitVersion.h"
