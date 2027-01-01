@@ -108,10 +108,10 @@
 #define ENABLE_DEBUG
 
 // Disable frequency bands check
-// #define DISABLE_FREQ_CHECK
+#define DISABLE_FREQ_CHECK
 
 // Disable frequency restrictions (satellite, ISS, etc)
-// #define DISABLE_FREQ_BAN
+#define DISABLE_FREQ_BAN
 
 // Enable UDID feature
 #define ENABLE_UDID
